@@ -1,0 +1,11 @@
+{
+  "name": "testes-selenium-webdriver",
+  "version": "1.0.0",
+  "description": "Testes Selenium WebDriver em JavaScript",
+  "scripts": {
+    "test": "node test/login.test.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0"
+  }
+}
